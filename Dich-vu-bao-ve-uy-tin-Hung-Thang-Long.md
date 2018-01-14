@@ -32,7 +32,7 @@ Và trong lúc bạn đang suy nghĩ về tình hình tại thực tế nhân vi
 Và trong lúc bạn đang nhâm nhi mẩu thông tin này, bạn sẽ hiểu nhân viên bảo vệ còn nhiệm vụ bảo đảm an toàn về cháy nổ sẵn sàng ứng phó sự cố bất trắc có thể xảy ra bất cứ lúc nào.
 
 
-### **Qản lý nhân sự tối ưu :**
+### **Quản lý nhân sự công ty bảo vệ tối ưu :**
 
 Từng chút từng chút một, bạn sẽ nhận thấy công việc quản lý điều hành nhân sự là việc đau đầu khó giải quyết nhất của hầu hết những nhà quản lý. Bạn hoàn toàn yên tâm khi công việc này không thuộc về bạn.
 
