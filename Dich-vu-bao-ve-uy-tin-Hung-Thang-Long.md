@@ -5,7 +5,7 @@ Bạn thực sự muốn trải nghiệm hợp tác với đơn vị bảo vệ 
 
 Bạn mong muốn nhận được nhiều hơn những gì mà hợp đồng thể hiện ?
 
-![](https://imgur.com/az5BEYm)
+
 
 
 # **Chất lượng dịch vụ bảo vệ uy tín ổn định :**
@@ -19,8 +19,6 @@ Và bạn càng lúc càng chăm chú hơn bạn hoàn toàn bất ngờ và ph�
 Chẳng phải sẽ rất tuyệt nếu như bạn chỉ mất 48 h đồng hồ để sở hữu ngay một lực lượng nhân sự chất lượng cao mà không mất quá nhiều thời gian đào tạo huấn luyện. Lực lượng nhân sự chuyên nghiệp có thể đáp ứng ngay yêu cầu công việc đề ra.
 Bây giờ tôi muốn giúp bạn trải nghiệm cảm giác bạn không phải chi quá nhiều ngay từ đầu như đồng phục, công cụ dụng cụ chuyên dụng và lương thưởng bảo hiểm y tế, bảo hiểm xã hội….v……v
 
-![cong ty bao ve chuyen nghiep](https://imgur.com/Ofps1C2)
-
 
 Trong khi bạn đang đọc từng câu từng chữ của bài viết này thì bạn hoàn toàn yên tâm và hài lòng về chất lượng nhân sự bảo vệ. Khách hàng tin tưởng và an tâm về hình ảnh công ty bạn.
 Bạn sẽ bắt đầu nhận thấy làm thế nào mà hai thế mạnh được cộng hưởng và giá trị xuất hiện trong tâm trí khách hàng luôn thuộc về công ty bạn.
@@ -32,8 +30,6 @@ Bạn sẽ rất quan tâm đến **[Công ty bảo vệ chuyên nghiệp tại 
 Và trong lúc bạn đang suy nghĩ về tình hình tại thực tế nhân viên bảo vệ thường xuyên báo cáo về ban chỉ huy sẵn sàng gọi hỗ trợ khi sự cố xảy ra. Kiểm tra kỹ xe ra vào công ty và đối tượng khả nghi lợi dụng cơ hội trà trộn vào khu vực mục tiêu.
 
 Và trong lúc bạn đang nhâm nhi mẩu thông tin này, bạn sẽ hiểu nhân viên bảo vệ còn nhiệm vụ bảo đảm an toàn về cháy nổ sẵn sàng ứng phó sự cố bất trắc có thể xảy ra bất cứ lúc nào.
- 
-![cong ty bao ve chuyen nghiep hcm](https://imgur.com/az5BEYm)
 
 
 ### **Qản lý nhân sự tối ưu :**
