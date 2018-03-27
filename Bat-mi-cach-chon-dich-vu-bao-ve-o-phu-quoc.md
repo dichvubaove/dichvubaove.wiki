@@ -1,4 +1,4 @@
-Để bắt nhịp với xu thế phát triển tại Tphcm **[bảo vệ ngày đêm TPHCM](https://github.com/dichvubaove/dichvubaove/wiki/Dich-vu-bao-ve-uy-tin-Hung-Thang-Long)** cung cấp dịch vụ bảo vệ tại Tphcm nhằm hỗ trợ quý doanh nghiệp, khách hàng yên tâm, tập trung kinh doanh.
+Để bắt nhịp với xu thế phát triển tại phú quốc **[Cong ty bao ve tai Duong Dong Phu Quoc](https://github.com/dichvubaove/dichvubaove/wiki/Dich-vu-bao-ve-Phu-Quoc-Hung-Thang-Long)** cung cấp dịch vụ bảo vệ tại phú quốc nhằm hỗ trợ quý doanh nghiệp, khách hàng yên tâm, tập trung kinh doanh.
 
 # **Bạn đã từng sử dụng dịch vụ bảo vệ uy tín của chúng tôi hay đây là lần đầu tiên ?**
 
@@ -6,7 +6,7 @@
 
 Chúng tôi dành lời cảm ơn sâu sắc tới doanh nghiệp, khách hàng đã và đang đồng hành cùng chúng tôi.
 
-Càng đọc tiếp, bạn sẽ càng nhận thấy vấn đề của mình được giải quyết nhanh chóng và thật tuyệt vời hơn nữa tiết lộ bí mật với một người bạn gặp nhau lần đầu. Ok chúng ta sẽ sớm hiểu rõ hơn về nhau. Chúng ta có đồng ý với quan điểm này không nhỉ ?
+Càng đọc tiếp, **[Công ty bảo vệ chuyên nghiệp ở tại Phú Quốc - https://www.kiwibox.com/dichvubaove/](https://www.kiwibox.com/dichvubaove/)** bạn sẽ càng nhận thấy vấn đề của mình được giải quyết nhanh chóng và thật tuyệt vời hơn nữa tiết lộ bí mật với một người bạn gặp nhau lần đầu. Ok chúng ta sẽ sớm hiểu rõ hơn về nhau. Chúng ta có đồng ý với quan điểm này không nhỉ ?
 
 Bạn muốn có nhân viên bảo vệ duy trì an ninh tuyệt đối tại đơn vị mình ?
 
@@ -16,7 +16,7 @@ Và bạn sẽ càng lúc càng cảm thấy tuyệt vời hơn về khả năng
 
 Bây giờ tôi muốn giúp bạn trải nghiệm cảm giác chương trình đào tạo nâng cao từng nhân viên là nhiệm vụ ưu tiên hàng đầu, cấp thiết. Nhằm đáp ứng tối đa nhu cầu khách hàng.
 
-Và trong lúc bạn đang nhâm nhi mẩu thông tin này, bạn sẽ thấy [Công ty bảo vệ chuyên nghiệp](https://github.com/dichvubaove/dichvubaove/wiki/Dich-vu-bao-ve-uy-tin-Hung-Thang-Long) tập huấn phát huy tính tự giác trong công việc, nâng cao hiệu suất làm việc, tinh thần tập trung đảm bảo an ninh tại mục tiêu trong bất cứ tình huống nào.
+Và trong lúc bạn đang nhâm nhi mẩu thông tin này, bạn sẽ thấy **[Dịch vụ Bảo vệ chuyên nghiệp Phú Quốc](https://medium.com/@dichvubaovephu/c%C3%B4ng-ty-d%E1%BB%8Bch-v%E1%BB%A5-b%E1%BA%A3o-v%E1%BB%87-t%E1%BA%A1i-d%C6%B0%C6%A1ng-%C4%91%C3%B4ng-ph%C3%BA-qu%E1%BB%91c-1f19c05c0fa4)** tập huấn phát huy tính tự giác trong công việc, nâng cao hiệu suất làm việc, tinh thần tập trung đảm bảo an ninh tại mục tiêu trong bất cứ tình huống nào.
 
 ## **Bạn muốn nhân viên bảo vệ uy tín phục vụ tốt khách hàng của mình ?**
 
@@ -32,10 +32,13 @@ Bạn sẽ bắt đầu nhận thấy làm thế nào mà bạn đang thắc m�
 
 ### **Bạn muốn chúng tôi cam kết chất lượng dịch vụ bảo vệ ?**
 
-Bạn sẽ rất quan tâm đến bạn có quyền thay đổi nhân sự khi bạn không hoàn toàn hài lòng thời gian thay đổi nhân sự khác trong 24h. và tất nhiên bạn không cần giải thích tại sao bạn cần thay đổi nhân sự.
+Bạn sẽ rất quan tâm đến bạn có quyền thay đổi nhân sự khi bạn không hoàn toàn hài lòng thời gian thay đổi nhân sự khác trong 24h. [Dịch vụ Bảo vệ chuyên nghiệp Phú Quốc - https://www.linkedin.com/in/dichvubaove/](https://www.linkedin.com/in/dichvubaove/) và tất nhiên bạn không cần giải thích tại sao bạn cần thay đổi nhân sự.
 
 Và trong lúc bạn đang suy nghĩ về bạn không phải chi bất kỳ khoản chi phí nào khác ngoài số tiền trong hợp đồng. tất cả mớ bòng bong bạn ủy quyền cho chúng tôi rồi đúng không ?
 
-Từng chút từng chút một, bạn sẽ nhận thấy bạn không phải chịu trách nhiệm khi sự cố xảy ra **[Dịch vụ an ninh TPHCM](https://github.com/dichvubaove/dichvubaove/wiki/Dich-vu-bao-ve-uy-tin-Hung-Thang-Long)** hoàn toàn chịu trách nhiệm và chịu bồi thường thiệt hại trong thời gian 30 ngày.
+Từng chút từng chút một, bạn sẽ nhận thấy bạn không phải chịu trách nhiệm khi sự cố xảy ra **[Bao ve chuyen nghiep Phu Quoc](https://github.com/dichvubaove/dichvubaove/wiki/Can-GAP-dich-vu-bao-ve-tai-phu-quoc-o-dau)** hoàn toàn chịu trách nhiệm và chịu bồi thường thiệt hại trong thời gian 30 ngày.
 
-Sẽ thế nào nếu bạn muốn biết thêm chi tiết về dịch vụ bạn liên hệ ngay nhận gói tư vấn, khảo sát mục tiêu miễn phí. Chúng tôi rất mong muốn hợp tác với bạn sớm hơn.
+Sẽ thế nào nếu bạn muốn biết thêm chi tiết về dịch vụ bạn liên hệ ngay nhận gói tư vấn, khảo sát mục tiêu miễn phí. 
+Chúng tôi rất mong muốn hợp tác với bạn sớm hơn.
+
+liên hệ với chúng tôi email: hunghthanglonginfor@gmail.com
